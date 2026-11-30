@@ -21,6 +21,7 @@ Table of Contents
 - [**branch**](https://github.com/mislav/gh-branch) - Extension for fuzzy finding, quickly switching between and deleting branches.
 - [**clean-branches**](https://github.com/davidraviv/gh-clean-branches) - Safely delete local branches that have no remotes and no hanging changes.
 - [**poi**](https://github.com/seachicken/gh-poi) - Safely clean up your local branches.
+- [**pr-cleanup**](https://github.com/debugtheworldbot/gh-pr-cleanup) - Fast-forward the base branch and clean up the matching local branch for a merged pull request.
 - [**tidy**](https://github.com/HaywardMorihara/gh-tidy) - Extension for tidying your Git workspace.
 - [**subrepo**](https://github.com/teaglebuilt/gh-subrepo) - Extension for managing git submodules
 
