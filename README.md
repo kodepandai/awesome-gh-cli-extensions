@@ -66,6 +66,7 @@ Table of Contents
 - [**user-status**](https://github.com/vilmibm/gh-user-status) - Set and get github user statuses.
 - [**watch**](https://github.com/justincampbell/gh-watch) - Watch GitHub resources (PRs, commits, branches) for state changes.
 - [**xplr**](https://github.com/sayanarijit/gh-xplr) - Explore GitHub repos using xplr via GitHub CLI.
+- [**trust**](https://github.com/shravanthium/gh-trust) - Risk-tiered Copilot Fusion review for AI-written PRs, with human sign-off and signed SOC 2 evidence.
 
 ## GitHub Education
 
