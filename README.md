@@ -100,6 +100,7 @@ Table of Contents
 - [**resto**](https://github.com/abdfnx/gh-resto) - a CLI app to send HTTP and API requests with beautiful TUI.
 - [**s**](https://github.com/gennaro-tedesco/gh-s) - Search GitHub repositories interactively from the command line.
 - [**semver**](https://github.com/koozz/gh-semver) - This GitHub CLI extension can be used determine the semantic version to release.
+- [**SocialMediaScraper**](https://github.com/shisan12323/gh-socialmediascraper) - Offline social-data catalog search, parameter inspection and JSON-file request preview (Linux x64, Node >=20).
 - [**timer**](https://github.com/anmalkov/gh-timer) - Extension that runs a timer or stopwatch.
 - [**user-stars**](https://github.com/korosuke613/gh-user-stars) - Extension that displays an interactive list of your github stars.
 - [**validate-repo**](https://github.com/govindsme/gh-validate-repo) - Extension that validates a cloned reposiory against a list of checks.
