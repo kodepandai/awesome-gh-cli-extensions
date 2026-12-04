@@ -58,6 +58,7 @@ Table of Contents
 - [**projects**](https://github.com/github/gh-projects) - Official extension for managing your github projects.
 - [**pulls**](https://github.com/AaronMoat/gh-pulls) - View all open pull requests you have created.
 - [**reaction**](https://github.com/ccoVeille/gh-reaction) - View recent GitHub emoji reactions on your posts and repositories, or someone else's.
+- [**relay**](https://github.com/iamjaekim/gh-relay) - Show GitHub Actions failure evidence for the current commit, with a terminal UI and JSON output.
 - [**repo-collab**](https://github.com/mislav/gh-repo-collab) - Extension to manage repository collaborators.
 - [**stars**](https://github.com/aymanbagabas/gh-stars) - GitHub stargazers in your terminal.
 - [**sql**](https://github.com/KOBA789/gh-sql) - Query GitHub Projects (beta) with SQL.
