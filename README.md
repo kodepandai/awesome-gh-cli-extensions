@@ -94,6 +94,7 @@ Table of Contents
 - [**install**](https://github.com/redraw/gh-install) - Install GitHub release binaries from the CLI interactively.
 - [**lockvet**](https://github.com/matteo-sung/gh-lockvet) - Vet the PR you're standing in for dependency risk: reads lockfile changes (36 formats) and flags vulnerabilities, malware shapes, typosquats and tampering.
 - [**markdown-preview**](https://github.com/yusukebe/gh-markdown-preview) - GitHub CLI extension to preview Markdown looks like GitHub.
+- [**nab**](https://github.com/s00d/gh-nab) - Install anything straight from git repos: release binaries, installers or source builds, picked for your OS without config. Update and pin by tags or branches.
 - [**py**](https://github.com/JessicaTegner/gh-py) - Write gh extensions from python, that's portable, with full support for installing packages.
 - [**releaser**](https://github.com/carlsberg/gh-releaser) - Extension to simplify starting and closing releases in GitFlow-based projects.
 - [**repo-explore**](https://github.com/samcoe/gh-repo-explore) - Extension to interactively explore a repo without cloning.
