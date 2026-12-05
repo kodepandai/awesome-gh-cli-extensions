@@ -56,6 +56,7 @@ Table of Contents
 - [**pr-todo**](https://github.com/Suree33/gh-pr-todo) - Extract TODO-style comments from pull request diffs.
 - [**profile**](https://github.com/gabe565/gh-profile) - Extension that allows you to use multiple GitHub accounts with the gh cli.
 - [**projects**](https://github.com/github/gh-projects) - Official extension for managing your github projects.
+- [**prtabs**](https://github.com/RamyAkin/gh-prtabs) - Shows which of your pull requests to other people's projects are waiting on you, and can check daily.
 - [**pulls**](https://github.com/AaronMoat/gh-pulls) - View all open pull requests you have created.
 - [**reaction**](https://github.com/ccoVeille/gh-reaction) - View recent GitHub emoji reactions on your posts and repositories, or someone else's.
 - [**repo-collab**](https://github.com/mislav/gh-repo-collab) - Extension to manage repository collaborators.
