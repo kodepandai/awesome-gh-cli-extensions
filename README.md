@@ -54,6 +54,7 @@ Table of Contents
 - [**org-users**](https://github.com/yermulnik/gh-org-users) - GH CLI extension to list all GitHub Org users.
 - [**outagedeck**](https://github.com/outagedeck/gh-outagedeck) - Check GitHub and cloud/SaaS dependency status from official vendor status feeds.
 - [**pr-todo**](https://github.com/Suree33/gh-pr-todo) - Extract TODO-style comments from pull request diffs.
+- [**prloop**](https://github.com/751836594/gh-prloop) - Close the post-PR follow-up loop: filter bot noise, diagnose flaky vs. real CI failures, protect approved PRs, and pack clean Markdown context for coding agents.
 - [**profile**](https://github.com/gabe565/gh-profile) - Extension that allows you to use multiple GitHub accounts with the gh cli.
 - [**projects**](https://github.com/github/gh-projects) - Official extension for managing your github projects.
 - [**pulls**](https://github.com/AaronMoat/gh-pulls) - View all open pull requests you have created.
