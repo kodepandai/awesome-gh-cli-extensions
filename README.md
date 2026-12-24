@@ -27,6 +27,7 @@ Table of Contents
 ## Github
 
 - [**actions-cache**](https://github.com/actions/gh-actions-cache) - Extension to manage the GitHub Actions caches being used in a GitHub repository.
+- [**actions-manager**](https://github.com/dsoftwareinc/gh-actions-manager) - Browse workflow runs and their logs, approve deployments, download artifacts, and update outdated actions.
 - [**actions-status**](https://github.com/rsese/gh-actions-status) - An extension to view the overall health of an organization's use of actions.
 - [**attach**](https://github.com/sudosubin/gh-attach) - Upload files to GitHub user-attachments and get a URL from the terminal.
 - [**bump**](https://github.com/johnmanjiro13/gh-bump) - Extension for bumping version of a repository.
