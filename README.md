@@ -65,6 +65,7 @@ Table of Contents
 - [**token**](https://github.com/Link-/gh-token) - Create an installation access token for a GitHub app from your terminal.
 - [**user-status**](https://github.com/vilmibm/gh-user-status) - Set and get github user statuses.
 - [**watch**](https://github.com/justincampbell/gh-watch) - Watch GitHub resources (PRs, commits, branches) for state changes.
+- [**wtn-work**](https://github.com/kimjooyoon/gh-wtn-work) - Check up to 100 public issue links for closed issues, archived repositories, and existing assignments before starting bounty work.
 - [**xplr**](https://github.com/sayanarijit/gh-xplr) - Explore GitHub repos using xplr via GitHub CLI.
 
 ## GitHub Education
